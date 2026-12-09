@@ -1,20 +1,20 @@
 {
-  "name": "sail",
-  "package": "sail",
-  "version": "1.0.0",
-  "title": "مكتبة sail — مكتبة sail للغة APL للغة APL",
-  "description": "مكتبة sail للغة APL. كلمات عربية للغة APL تلف حزمة sail.",
-  "entry": "sail_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sail"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sail"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sail"
+ "name": "sail",
+ "package": "sail",
+ "version": "1.0.0",
+ "title": "مكتبة sail للغة APL",
+ "description": "مكتبة sail للغة APL. كلمات عربية للغة APL تلف حزمة sail.",
+ "entry": "sail_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sail"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sail"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sail"
 }
